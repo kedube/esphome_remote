@@ -6,6 +6,8 @@ Info screen. Add entries under **Unreleased** as part of each change; the releas
 rotates that section into a version heading and publishes it as the release's Highlights.
 
 ## Unreleased
+- `tools/ui_preview/` works with ESPHome 2026.12, which sets its watchdog and loop sleep
+  limits through generated defines.
 
 ## 4.14 — 2026-10-30
 - Builds with ESPHome 2026.10.1. ESPHome 2026.10.0 cannot compile the firmware (it places
